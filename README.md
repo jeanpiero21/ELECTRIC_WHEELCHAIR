@@ -2,6 +2,8 @@
 
 **2.º lugar mundial · Volting Cup, IROS 2025 (China)** · UTEC, en colaboración con el LISV (Université Paris-Saclay)
 
+🏆 [Ver certificado](#reconocimiento) · 📄 [Reporte técnico](FreeWheels___IROS.pdf)
+
 Silla de ruedas eléctrica que se maneja **sin las manos**: un IMU en la espalda mide la inclinación del torso y la silla avanza, retrocede o gira según hacia dónde se incline el usuario. Se validó con una rutina completa de Marinera en silla de ruedas, con el piloto usando las manos para el pañuelo.
 
 Este repositorio contiene el **software y firmware de control**: la Raspberry Pi estima la orientación del torso y el Arduino la convierte en comandos de motor con capas de seguridad.
@@ -165,3 +167,12 @@ Se hizo una prueba de campo con una rutina de Marinera de unos 2 minutos: arranq
 ## Equipo
 
 Proyecto del equipo FreeWheels de UTEC, supervisado por el Prof. Jhedmar Callupe-Luna, en colaboración con el Prof. Eric Monacelli (LISV, Université Paris-Saclay).
+
+## Reconocimiento
+
+**🥈 Segundo lugar — Volting Cup, IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS 2025)**
+Hangzhou, China · 19–25 de octubre de 2025
+
+<p align="center">
+  <a href="certificado.jpg"><img src="certificado.jpg" alt="Certificado de segundo lugar en la Volting Cup, IROS 2025" width="480"></a>
+</p>
