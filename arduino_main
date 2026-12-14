@@ -328,3 +328,4 @@ void loop() {
   //mostrarEstadoDebug();
   
   delay(10); // Pequeña pausa para estabilidad
+}
